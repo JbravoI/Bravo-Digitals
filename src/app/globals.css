@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  background: #07111f;
+}
+
+body {
+  background: #f6f8fb;
+  color: #10233f;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  background: #35d4c5;
+  color: #07111f;
+}
+
+.brand-grid {
+  background-image: linear-gradient(rgba(91, 119, 156, .14) 1px, transparent 1px), linear-gradient(90deg, rgba(91, 119, 156, .14) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.slick-dots {
+  color: #1A21BC;
+}
+
+.slick-dots li.slick-active button:before {
+  opacity: 1;
+  color: #1A21BC !important;
+}
+
+.slick-dots li button:before {
+  font-size: 11px !important;
+}
